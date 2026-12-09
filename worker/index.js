@@ -19,10 +19,6 @@ const APP_CONFIG = {
     name: "Map Memory",
     issueLabel: "map-memory",
   },
-  gphones: {
-    name: "GPhones",
-    issueLabel: "gphones",
-  },
   "adguard-dns": {
     name: "AGD Remote",
     issueLabel: "AGD Remote",

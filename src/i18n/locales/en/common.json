@@ -95,30 +95,6 @@
       "step3": "Browse the map view to explore all the places you've visited over time."
     }
   },
-  "gphones": {
-    "name": "GPhones",
-    "tagline": "GPS-powered speed at your fingertips",
-    "description": "Measure your real-time speed using GPS and keep a detailed record of every trip.",
-    "features": {
-      "speed": {
-        "title": "Real-time Speed",
-        "description": "Get accurate, GPS-based speed readings displayed in a clean, easy-to-read format."
-      },
-      "tracking": {
-        "title": "Trip Recording",
-        "description": "Record your entire journey with detailed speed data throughout the trip."
-      },
-      "history": {
-        "title": "Speed History",
-        "description": "Review past trips with speed graphs, max speed, average speed, and distance."
-      }
-    },
-    "guide": {
-      "step1": "Open GPhones and grant GPS permissions for accurate speed readings.",
-      "step2": "Start a trip recording to capture your speed throughout the journey.",
-      "step3": "Review your trip history with detailed speed charts and statistics."
-    }
-  },
   "adguardDns": {
     "name": "AGD Remote",
     "tagline": "Take control of your DNS filtering",

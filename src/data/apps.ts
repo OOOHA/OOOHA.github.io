@@ -1,6 +1,5 @@
 import {
   Filter,
-  Gauge,
   Languages,
   LayoutDashboard,
   MapPin,
@@ -94,28 +93,6 @@ export const apps: AppData[] = [
       "mapMemory.guide.step1",
       "mapMemory.guide.step2",
       "mapMemory.guide.step3",
-    ],
-  },
-  {
-    id: "gphones",
-    nameKey: "gphones.name",
-    taglineKey: "gphones.tagline",
-    descriptionKey: "gphones.description",
-    color: "var(--color-gphones)",
-    gradient: "from-emerald-500 to-teal-500",
-    icon: Gauge,
-    appStoreUrl: "https://apps.apple.com/app/gphones/id6760122780",
-    iconPath: "/icons/gphones-light.png",
-    iconPathDark: "/icons/gphones-dark.png",
-    features: [
-      { titleKey: "gphones.features.speed.title", descriptionKey: "gphones.features.speed.description", icon: Gauge },
-      { titleKey: "gphones.features.tracking.title", descriptionKey: "gphones.features.tracking.description", icon: Gauge },
-      { titleKey: "gphones.features.history.title", descriptionKey: "gphones.features.history.description", icon: Gauge },
-    ],
-    guideSteps: [
-      "gphones.guide.step1",
-      "gphones.guide.step2",
-      "gphones.guide.step3",
     ],
   },
   {

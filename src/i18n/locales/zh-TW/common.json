@@ -95,30 +95,6 @@
       "step3": "瀏覽地圖檢視，探索您一路以來到訪過的所有地點。"
     }
   },
-  "gphones": {
-    "name": "GPhones",
-    "tagline": "GPS 驅動的即時速度",
-    "description": "使用 GPS 測量即時速度，並詳細記錄每段旅程。",
-    "features": {
-      "speed": {
-        "title": "即時速度",
-        "description": "獲取精準的 GPS 速度讀數，以清晰易讀的格式顯示。"
-      },
-      "tracking": {
-        "title": "旅程記錄",
-        "description": "記錄整段旅程，包含行進中的詳細速度數據。"
-      },
-      "history": {
-        "title": "速度歷史",
-        "description": "回顧過去的旅程，查看速度圖表、最高速度、平均速度和距離。"
-      }
-    },
-    "guide": {
-      "step1": "開啟 GPhones 並授予 GPS 權限以獲取精確的速度讀數。",
-      "step2": "開始旅程記錄，捕捉整段行程中的速度數據。",
-      "step3": "查看旅程歷史，包含詳細的速度圖表和統計資料。"
-    }
-  },
   "adguardDns": {
     "name": "AGD Remote",
     "tagline": "掌控你的 DNS 過濾設定",

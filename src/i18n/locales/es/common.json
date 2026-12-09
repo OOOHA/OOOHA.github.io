@@ -95,30 +95,6 @@
       "step3": "Explora la vista de mapa para descubrir todos los lugares que has visitado con el tiempo."
     }
   },
-  "gphones": {
-    "name": "GPhones",
-    "tagline": "Velocidad GPS al alcance de tu mano",
-    "description": "Mide tu velocidad en tiempo real usando GPS y lleva un registro detallado de cada viaje.",
-    "features": {
-      "speed": {
-        "title": "Velocidad en tiempo real",
-        "description": "Obtén lecturas de velocidad precisas basadas en GPS, mostradas en un formato limpio y fácil de leer."
-      },
-      "tracking": {
-        "title": "Grabación de viaje",
-        "description": "Graba todo tu viaje con datos de velocidad detallados a lo largo del trayecto."
-      },
-      "history": {
-        "title": "Historial de velocidad",
-        "description": "Revisa viajes pasados con gráficos de velocidad, velocidad máxima, promedio y distancia."
-      }
-    },
-    "guide": {
-      "step1": "Abre GPhones y otorga permisos GPS para lecturas de velocidad precisas.",
-      "step2": "Inicia una grabación de viaje para capturar tu velocidad durante el trayecto.",
-      "step3": "Revisa tu historial de viajes con gráficos de velocidad detallados y estadísticas."
-    }
-  },
   "adguardDns": {
     "name": "AGD Remote",
     "tagline": "Controla tu filtrado DNS",

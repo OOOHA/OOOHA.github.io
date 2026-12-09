@@ -95,30 +95,6 @@
       "step3": "Erkunde in der Kartenansicht alle Orte, die du im Laufe der Zeit besucht hast."
     }
   },
-  "gphones": {
-    "name": "GPhones",
-    "tagline": "GPS-gestützte Geschwindigkeit auf Knopfdruck",
-    "description": "Miss deine Echtzeit-Geschwindigkeit per GPS und führe detaillierte Aufzeichnungen jeder Fahrt.",
-    "features": {
-      "speed": {
-        "title": "Echtzeit-Geschwindigkeit",
-        "description": "Erhalte genaue, GPS-basierte Geschwindigkeitsmessungen in einem klaren, leicht lesbaren Format."
-      },
-      "tracking": {
-        "title": "Fahrtaufzeichnung",
-        "description": "Zeichne deine gesamte Fahrt mit detaillierten Geschwindigkeitsdaten auf."
-      },
-      "history": {
-        "title": "Geschwindigkeitsverlauf",
-        "description": "Überprüfe vergangene Fahrten mit Geschwindigkeitsdiagrammen, Höchstgeschwindigkeit, Durchschnittsgeschwindigkeit und Entfernung."
-      }
-    },
-    "guide": {
-      "step1": "Öffne GPhones und erteile die GPS-Berechtigung für genaue Geschwindigkeitsmessungen.",
-      "step2": "Starte eine Fahrtaufzeichnung, um deine Geschwindigkeit während der gesamten Fahrt zu erfassen.",
-      "step3": "Überprüfe deinen Fahrtverlauf mit detaillierten Geschwindigkeitsdiagrammen und Statistiken."
-    }
-  },
   "adguardDns": {
     "name": "AGD Remote",
     "tagline": "Volle Kontrolle über deine DNS-Filterung",

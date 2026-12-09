@@ -95,30 +95,6 @@
       "step3": "지도 보기에서 그동안 방문한 모든 장소를 탐색하세요."
     }
   },
-  "gphones": {
-    "name": "GPhones",
-    "tagline": "GPS 기반 속도를 손끝에서",
-    "description": "GPS를 이용하여 실시간 속도를 측정하고 모든 이동 기록을 상세히 저장합니다.",
-    "features": {
-      "speed": {
-        "title": "실시간 속도",
-        "description": "깔끔하고 읽기 쉬운 화면에서 정확한 GPS 기반 속도를 확인하세요."
-      },
-      "tracking": {
-        "title": "이동 기록",
-        "description": "이동 중 상세한 속도 데이터와 함께 전체 경로를 기록하세요."
-      },
-      "history": {
-        "title": "속도 기록",
-        "description": "속도 그래프, 최고 속도, 평균 속도, 거리 등 과거 이동 기록을 확인하세요."
-      }
-    },
-    "guide": {
-      "step1": "GPhones를 열고 정확한 속도 측정을 위해 GPS 권한을 허용하세요.",
-      "step2": "이동 기록을 시작하여 경로 전체의 속도를 기록하세요.",
-      "step3": "상세한 속도 차트와 통계로 이동 기록을 확인하세요."
-    }
-  },
   "adguardDns": {
     "name": "AGD Remote",
     "tagline": "DNS 필터링을 자유롭게 제어하세요",
